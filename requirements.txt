@@ -1,0 +1,8 @@
+numpy<2.3
+pandas<3.0
+scikit-learn
+librosa
+soundfile
+streamlit
+plotly
+pennylane
